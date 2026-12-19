@@ -10,15 +10,15 @@ use eframe::egui::{
 
 use crate::convert::{self, ConvertOptions, ConvertResult, InputKind, ResizeOption, TargetFormat};
 
-const BG_WINDOW: Color32 = Color32::from_rgb(24, 24, 24);
-const BG_BAR: Color32 = Color32::from_rgb(32, 32, 32);
-const BG_CARD: Color32 = Color32::from_rgb(38, 38, 38);
-const BORDER_SUBTLE: Color32 = Color32::from_rgb(56, 56, 56);
-const TEXT_PRIMARY: Color32 = Color32::from_rgb(243, 243, 243);
-const TEXT_SECONDARY: Color32 = Color32::from_rgb(176, 176, 176);
-const ACCENT: Color32 = Color32::from_rgb(96, 205, 255);
-const SUCCESS: Color32 = Color32::from_rgb(108, 203, 95);
-const DANGER: Color32 = Color32::from_rgb(240, 100, 100);
+const BG_WINDOW: Color32 = Color32::from_rgb(17, 18, 20);
+const BG_BAR: Color32 = Color32::from_rgb(17, 18, 20);
+const BG_CARD: Color32 = Color32::from_rgb(23, 24, 28);
+const BORDER_SUBTLE: Color32 = Color32::from_rgb(38, 40, 46);
+const TEXT_PRIMARY: Color32 = Color32::from_rgb(236, 238, 242);
+const TEXT_SECONDARY: Color32 = Color32::from_rgb(138, 143, 152);
+const ACCENT: Color32 = Color32::from_rgb(236, 238, 242);
+const SUCCESS: Color32 = Color32::from_rgb(74, 222, 128);
+const DANGER: Color32 = Color32::from_rgb(248, 113, 113);
 
 #[derive(Clone, Debug)]
 enum JobState {
